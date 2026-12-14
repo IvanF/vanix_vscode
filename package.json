@@ -51,5 +51,12 @@
   "main": "./src/extension.js",
   "activationEvents": [
     "onLanguage:vanix"
+  ],
+  "files": [
+    "src/extension.js",
+    "language-configuration.json",
+    "syntaxes/vanix.tmLanguage.json",
+    "snippets/vanix.json",
+    "README.md"
   ]
 }
