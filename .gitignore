@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# Extension packages and build output
+*.vsix
+out/
+dist/
+coverage/
+*.tsbuildinfo
+
+# Local editor and test state
+.vscode-test/
+.vscode/
+.idea/
+.DS_Store
+
+# Logs and local secrets
+*.log
+npm-debug.log*
+.env
+.env.*
+!.env.example
+*.pem
+*.key

@@ -1,0 +1,55 @@
+{
+  "name": "vanix-language",
+  "displayName": "Vanix Language",
+  "description": "Syntax highlighting and snippets for the Vanix programming language",
+  "version": "0.1.0",
+  "publisher": "vanix-lang",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Programming Languages"
+  ],
+  "contributes": {
+    "languages": [
+      {
+        "id": "vanix",
+        "aliases": [
+          "Vanix",
+          "vanix"
+        ],
+        "extensions": [
+          ".vnx"
+        ],
+        "configuration": "./language-configuration.json"
+      }
+    ],
+    "grammars": [
+      {
+        "language": "vanix",
+        "scopeName": "source.vanix",
+        "path": "./syntaxes/vanix.tmLanguage.json"
+      }
+    ],
+    "snippets": [
+      {
+        "language": "vanix",
+        "path": "./snippets/vanix.json"
+      }
+    ],
+    "configuration": {
+      "title": "Vanix",
+      "properties": {
+        "vanix.checkerPath": {
+          "type": "string",
+          "default": "",
+          "description": "Absolute path to the vanix-check executable built from Vanix_compiler."
+        }
+      }
+    }
+  },
+  "main": "./src/extension.js",
+  "activationEvents": [
+    "onLanguage:vanix"
+  ]
+}

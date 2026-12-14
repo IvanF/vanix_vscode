@@ -1,0 +1,41 @@
+{
+  "name": "Vanix",
+  "scopeName": "source.vanix",
+  "patterns": [
+    { "include": "#comments" },
+    { "include": "#strings" },
+    { "include": "#declarations" },
+    { "include": "#events" },
+    { "include": "#numbers" },
+    { "include": "#keywords" },
+    { "include": "#operators" }
+  ],
+  "repository": {
+    "comments": { "patterns": [
+      { "name": "comment.line.double-slash.vanix", "match": "//.*$" },
+      { "name": "comment.block.vanix", "begin": "/\\*", "end": "\\*/" }
+    ] },
+    "strings": { "patterns": [
+      { "name": "string.quoted.double.vanix", "begin": "\"", "end": "\"", "patterns": [{ "match": "\\\\[nrt0\\\\\"']", "name": "constant.character.escape.vanix" }] },
+      { "name": "string.quoted.single.vanix", "begin": "'", "end": "'", "patterns": [{ "match": "\\\\[nrt0\\\\\"']", "name": "constant.character.escape.vanix" }] }
+    ] },
+    "declarations": { "patterns": [
+      { "match": "\\b(fn)\\s+([A-Za-z_][A-Za-z0-9_]*)", "captures": { "1": { "name": "keyword.declaration.function.vanix" }, "2": { "name": "entity.name.function.vanix" } } },
+      { "match": "\\b(type|enum|bits|state|emitter)\\s+(@?[A-Za-z_][A-Za-z0-9_.]*)", "captures": { "1": { "name": "keyword.declaration.vanix" }, "2": { "name": "entity.name.type.vanix" } } }
+    ] },
+    "events": { "patterns": [
+      { "name": "entity.name.event.vanix", "match": "@[A-Za-z_][A-Za-z0-9_.]*" }
+    ] },
+    "numbers": { "patterns": [
+      { "name": "constant.numeric.vanix", "match": "\\b(?:0x[0-9A-Fa-f]+|0b[01]+|[0-9]+\\.[0-9]+(?:[eE][+-]?[0-9]+)?|[0-9]+)\\b" },
+      { "name": "constant.language.boolean.vanix", "match": "\\b(?:true|false)\\b" }
+    ] },
+    "keywords": { "patterns": [
+      { "name": "keyword.control.vanix", "match": "\\b(?:import|export|as|fn|type|enum|bits|state|emitter|let|mut|match|drop|emit|never|latest)\\b" }
+    ] },
+    "operators": { "patterns": [
+      { "name": "keyword.operator.pipeline.vanix", "match": "->|=>" },
+      { "name": "keyword.operator.vanix", "match": "==|!=|<=|>=|\\.\\.|[+*/%<>=&|?-]" }
+    ] }
+  }
+}

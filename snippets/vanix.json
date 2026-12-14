@@ -1,0 +1,6 @@
+{
+  "Function": { "prefix": "fn", "body": "fn ${1:name}(${2:arg}: ${3:int}): ${4:int} => ${5:arg}", "description": "Функция Vanix" },
+  "Emitter": { "prefix": "emitter", "body": "export emitter @${1:event}(${2:value}: ${3:int})", "description": "Объявление события" },
+  "Pipeline": { "prefix": "pipeline", "body": "@${1:Event.ready} -> ${2:handle} -> |", "description": "Обработчик события" },
+  "State": { "prefix": "state", "body": "state ${1:name}: ${2:int} = ${3:0}", "description": "Состояние между событиями" }
+}
