@@ -1,0 +1,33 @@
+{
+  "$schema": "vscode://schemas/color-theme",
+  "name": "Vanix Night",
+  "type": "dark",
+  "colors": {
+    "editor.background": "#101923",
+    "editor.foreground": "#DCE7EA",
+    "editorLineNumber.foreground": "#637B86",
+    "editorLineNumber.activeForeground": "#B6D7DD",
+    "editorCursor.foreground": "#70E3CE",
+    "editor.selectionBackground": "#31536C",
+    "editor.lineHighlightBackground": "#182735",
+    "editorIndentGuide.background1": "#30424E",
+    "editorIndentGuide.activeBackground1": "#668999",
+    "editorBracketMatch.background": "#284F55",
+    "editorBracketMatch.border": "#70E3CE",
+    "editor.findMatchBackground": "#8B663C",
+    "editor.findMatchHighlightBackground": "#5D4C3B"
+  },
+  "tokenColors": [
+    { "scope": ["source.vanix"], "settings": { "foreground": "#DCE7EA" } },
+    { "scope": ["comment.line.double-slash.vanix", "comment.block.vanix"], "settings": { "foreground": "#91AAB1", "fontStyle": "italic" } },
+    { "scope": ["string.quoted.double.vanix", "string.quoted.single.vanix"], "settings": { "foreground": "#BCE39D" } },
+    { "scope": ["constant.character.escape.vanix"], "settings": { "foreground": "#F2C97D" } },
+    { "scope": ["constant.numeric.vanix", "constant.language.boolean.vanix"], "settings": { "foreground": "#F2C97D" } },
+    { "scope": ["keyword.control.vanix", "keyword.declaration.vanix", "keyword.declaration.function.vanix"], "settings": { "foreground": "#C9A8F2" } },
+    { "scope": ["entity.name.event.vanix"], "settings": { "foreground": "#70E3CE", "fontStyle": "bold" } },
+    { "scope": ["entity.name.function.vanix"], "settings": { "foreground": "#8CC9F5" } },
+    { "scope": ["entity.name.type.vanix"], "settings": { "foreground": "#F0AB9B" } },
+    { "scope": ["keyword.operator.pipeline.vanix"], "settings": { "foreground": "#70E3CE", "fontStyle": "bold" } },
+    { "scope": ["keyword.operator.vanix"], "settings": { "foreground": "#D5C9ED" } }
+  ]
+}

@@ -1,14 +1,15 @@
 {
   "name": "vanix-language",
   "displayName": "Vanix Language",
-  "description": "Syntax highlighting and snippets for the Vanix programming language",
-  "version": "0.1.0",
+  "description": "Vanix language support with syntax highlighting, completion, diagnostics, snippets, and a color theme",
+  "version": "0.2.0",
   "publisher": "IvanFeofilaktov",
   "engines": {
     "vscode": "^1.85.0"
   },
   "categories": [
-    "Programming Languages"
+    "Programming Languages",
+    "Themes"
   ],
   "contributes": {
     "languages": [
@@ -46,7 +47,14 @@
           "description": "Absolute path to the vanix-check executable built from Vanix_compiler."
         }
       }
-    }
+    },
+    "themes": [
+      {
+        "label": "Vanix Night",
+        "uiTheme": "vs-dark",
+        "path": "./themes/vanix-night-color-theme.json"
+      }
+    ]
   },
   "main": "./src/extension.js",
   "activationEvents": [
@@ -57,6 +65,7 @@
     "language-configuration.json",
     "syntaxes/vanix.tmLanguage.json",
     "snippets/vanix.json",
-    "README.md"
+    "README.md",
+    "themes/vanix-night-color-theme.json"
   ]
 }
