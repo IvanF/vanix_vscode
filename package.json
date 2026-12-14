@@ -3,7 +3,7 @@
   "displayName": "Vanix Language",
   "description": "Syntax highlighting and snippets for the Vanix programming language",
   "version": "0.1.0",
-  "publisher": "vanix-lang",
+  "publisher": "IvanFeofilaktov",
   "engines": {
     "vscode": "^1.85.0"
   },
